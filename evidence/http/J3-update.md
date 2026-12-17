@@ -1,6 +1,6 @@
 # J3 Review / update — HTTP, access-rule and stored-data evidence
 
-Captured by `npm run evidence:http` on 2026-12-17T23:34:52.174Z against the real server process (http://localhost:3456, pid 10460) and a freshly seeded SQLite file.
+Captured by `npm run evidence:http` on 2026-12-17T23:48:47.186Z against the real server process (http://localhost:3456, pid 27652) and a freshly seeded SQLite file.
 
 Request #13: manager assigns tech.salma; she starts and resolves it; manager closes it.
 
@@ -53,9 +53,9 @@ x-frame-options: SAMEORIGIN
   "requester_id": 5,
   "assignee_id": 3,
   "resolution_note": null,
-  "created_at": "2026-12-17T23:34:51.576Z",
-  "updated_at": "2026-12-17T23:34:52.510Z",
-  "deadline_at": "2026-12-18T03:34:51.576Z",
+  "created_at": "2026-12-17T23:48:46.580Z",
+  "updated_at": "2026-12-17T23:48:47.519Z",
+  "deadline_at": "2026-12-18T03:48:46.580Z",
   "resolved_at": null,
   "requester_name": "Nour Ibrahim",
   "assignee_name": "Salma Fathy",
@@ -66,7 +66,7 @@ x-frame-options: SAMEORIGIN
       "from_status": null,
       "to_status": "new",
       "note": "Request reported",
-      "changed_at": "2026-12-17T23:34:51.576Z",
+      "changed_at": "2026-12-17T23:48:46.580Z",
       "changed_by_name": "Nour Ibrahim"
     },
     {
@@ -74,7 +74,7 @@ x-frame-options: SAMEORIGIN
       "from_status": "new",
       "to_status": "assigned",
       "note": "Assigned to Salma Fathy",
-      "changed_at": "2026-12-17T23:34:52.510Z",
+      "changed_at": "2026-12-17T23:48:47.519Z",
       "changed_by_name": "Mona Adel"
     }
   ]
@@ -134,9 +134,9 @@ x-frame-options: SAMEORIGIN
   "requester_id": 5,
   "assignee_id": 3,
   "resolution_note": null,
-  "created_at": "2026-12-17T23:34:51.576Z",
-  "updated_at": "2026-12-17T23:34:52.517Z",
-  "deadline_at": "2026-12-18T03:34:51.576Z",
+  "created_at": "2026-12-17T23:48:46.580Z",
+  "updated_at": "2026-12-17T23:48:47.526Z",
+  "deadline_at": "2026-12-18T03:48:46.580Z",
   "resolved_at": null,
   "requester_name": "Nour Ibrahim",
   "assignee_name": "Salma Fathy",
@@ -147,7 +147,7 @@ x-frame-options: SAMEORIGIN
       "from_status": null,
       "to_status": "new",
       "note": "Request reported",
-      "changed_at": "2026-12-17T23:34:51.576Z",
+      "changed_at": "2026-12-17T23:48:46.580Z",
       "changed_by_name": "Nour Ibrahim"
     },
     {
@@ -155,7 +155,7 @@ x-frame-options: SAMEORIGIN
       "from_status": "new",
       "to_status": "assigned",
       "note": "Assigned to Salma Fathy",
-      "changed_at": "2026-12-17T23:34:52.510Z",
+      "changed_at": "2026-12-17T23:48:47.519Z",
       "changed_by_name": "Mona Adel"
     },
     {
@@ -163,7 +163,7 @@ x-frame-options: SAMEORIGIN
       "from_status": "assigned",
       "to_status": "in_progress",
       "note": null,
-      "changed_at": "2026-12-17T23:34:52.517Z",
+      "changed_at": "2026-12-17T23:48:47.526Z",
       "changed_by_name": "Salma Fathy"
     }
   ]
@@ -229,10 +229,10 @@ x-frame-options: SAMEORIGIN
   "requester_id": 5,
   "assignee_id": 3,
   "resolution_note": "Replaced pump shaft seal and refilled oil.",
-  "created_at": "2026-12-17T23:34:51.576Z",
-  "updated_at": "2026-12-17T23:34:52.520Z",
-  "deadline_at": "2026-12-18T03:34:51.576Z",
-  "resolved_at": "2026-12-17T23:34:52.520Z",
+  "created_at": "2026-12-17T23:48:46.580Z",
+  "updated_at": "2026-12-17T23:48:47.530Z",
+  "deadline_at": "2026-12-18T03:48:46.580Z",
+  "resolved_at": "2026-12-17T23:48:47.530Z",
   "requester_name": "Nour Ibrahim",
   "assignee_name": "Salma Fathy",
   "overdue": false,
@@ -242,7 +242,7 @@ x-frame-options: SAMEORIGIN
       "from_status": null,
       "to_status": "new",
       "note": "Request reported",
-      "changed_at": "2026-12-17T23:34:51.576Z",
+      "changed_at": "2026-12-17T23:48:46.580Z",
       "changed_by_name": "Nour Ibrahim"
     },
     {
@@ -250,7 +250,7 @@ x-frame-options: SAMEORIGIN
       "from_status": "new",
       "to_status": "assigned",
       "note": "Assigned to Salma Fathy",
-      "changed_at": "2026-12-17T23:34:52.510Z",
+      "changed_at": "2026-12-17T23:48:47.519Z",
       "changed_by_name": "Mona Adel"
     },
     {
@@ -258,7 +258,7 @@ x-frame-options: SAMEORIGIN
       "from_status": "assigned",
       "to_status": "in_progress",
       "note": null,
-      "changed_at": "2026-12-17T23:34:52.517Z",
+      "changed_at": "2026-12-17T23:48:47.526Z",
       "changed_by_name": "Salma Fathy"
     },
     {
@@ -266,7 +266,7 @@ x-frame-options: SAMEORIGIN
       "from_status": "in_progress",
       "to_status": "resolved",
       "note": "Replaced pump shaft seal and refilled oil.",
-      "changed_at": "2026-12-17T23:34:52.520Z",
+      "changed_at": "2026-12-17T23:48:47.530Z",
       "changed_by_name": "Salma Fathy"
     }
   ]
@@ -304,10 +304,10 @@ x-frame-options: SAMEORIGIN
   "requester_id": 5,
   "assignee_id": 3,
   "resolution_note": "Replaced pump shaft seal and refilled oil.",
-  "created_at": "2026-12-17T23:34:51.576Z",
-  "updated_at": "2026-12-17T23:34:52.522Z",
-  "deadline_at": "2026-12-18T03:34:51.576Z",
-  "resolved_at": "2026-12-17T23:34:52.520Z",
+  "created_at": "2026-12-17T23:48:46.580Z",
+  "updated_at": "2026-12-17T23:48:47.532Z",
+  "deadline_at": "2026-12-18T03:48:46.580Z",
+  "resolved_at": "2026-12-17T23:48:47.530Z",
   "requester_name": "Nour Ibrahim",
   "assignee_name": "Salma Fathy",
   "overdue": false,
@@ -317,7 +317,7 @@ x-frame-options: SAMEORIGIN
       "from_status": null,
       "to_status": "new",
       "note": "Request reported",
-      "changed_at": "2026-12-17T23:34:51.576Z",
+      "changed_at": "2026-12-17T23:48:46.580Z",
       "changed_by_name": "Nour Ibrahim"
     },
     {
@@ -325,7 +325,7 @@ x-frame-options: SAMEORIGIN
       "from_status": "new",
       "to_status": "assigned",
       "note": "Assigned to Salma Fathy",
-      "changed_at": "2026-12-17T23:34:52.510Z",
+      "changed_at": "2026-12-17T23:48:47.519Z",
       "changed_by_name": "Mona Adel"
     },
     {
@@ -333,7 +333,7 @@ x-frame-options: SAMEORIGIN
       "from_status": "assigned",
       "to_status": "in_progress",
       "note": null,
-      "changed_at": "2026-12-17T23:34:52.517Z",
+      "changed_at": "2026-12-17T23:48:47.526Z",
       "changed_by_name": "Salma Fathy"
     },
     {
@@ -341,7 +341,7 @@ x-frame-options: SAMEORIGIN
       "from_status": "in_progress",
       "to_status": "resolved",
       "note": "Replaced pump shaft seal and refilled oil.",
-      "changed_at": "2026-12-17T23:34:52.520Z",
+      "changed_at": "2026-12-17T23:48:47.530Z",
       "changed_by_name": "Salma Fathy"
     },
     {
@@ -349,7 +349,7 @@ x-frame-options: SAMEORIGIN
       "from_status": "resolved",
       "to_status": "closed",
       "note": null,
-      "changed_at": "2026-12-17T23:34:52.522Z",
+      "changed_at": "2026-12-17T23:48:47.532Z",
       "changed_by_name": "Mona Adel"
     }
   ]
@@ -369,7 +369,7 @@ SELECT id, status, assignee_id, resolution_note, resolved_at FROM requests WHERE
     "status": "closed",
     "assignee_id": 3,
     "resolution_note": "Replaced pump shaft seal and refilled oil.",
-    "resolved_at": "2026-12-17T23:34:52.520Z"
+    "resolved_at": "2026-12-17T23:48:47.530Z"
   }
 ]
 ```
@@ -387,35 +387,35 @@ SELECT from_status, to_status, changed_by, note, changed_at FROM status_history 
     "to_status": "new",
     "changed_by": 5,
     "note": "Request reported",
-    "changed_at": "2026-12-17T23:34:51.576Z"
+    "changed_at": "2026-12-17T23:48:46.580Z"
   },
   {
     "from_status": "new",
     "to_status": "assigned",
     "changed_by": 1,
     "note": "Assigned to Salma Fathy",
-    "changed_at": "2026-12-17T23:34:52.510Z"
+    "changed_at": "2026-12-17T23:48:47.519Z"
   },
   {
     "from_status": "assigned",
     "to_status": "in_progress",
     "changed_by": 3,
     "note": null,
-    "changed_at": "2026-12-17T23:34:52.517Z"
+    "changed_at": "2026-12-17T23:48:47.526Z"
   },
   {
     "from_status": "in_progress",
     "to_status": "resolved",
     "changed_by": 3,
     "note": "Replaced pump shaft seal and refilled oil.",
-    "changed_at": "2026-12-17T23:34:52.520Z"
+    "changed_at": "2026-12-17T23:48:47.530Z"
   },
   {
     "from_status": "resolved",
     "to_status": "closed",
     "changed_by": 1,
     "note": null,
-    "changed_at": "2026-12-17T23:34:52.522Z"
+    "changed_at": "2026-12-17T23:48:47.532Z"
   }
 ]
 ```

@@ -155,7 +155,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     '',
     '- Focused the Status select and pressed ArrowDown: filter changed to "All" and the board reloaded.',
     `- Focused the first "#id" row button and pressed Enter: detail panel opened and focus moved to \`#${detailFocused}\`.`,
-    '- The report dialog is a native <dialog>: Escape closes it (checked manually, see docs/testing.md).',
+    '- The report dialog is a native <dialog>: Escape closes it (verified automatically in Chrome and Edge, see compatibility.md).',
     '',
   ].join('\n'));
 

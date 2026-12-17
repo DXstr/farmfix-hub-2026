@@ -1,6 +1,6 @@
 # J2 server-side validation evidence
 
-Captured by `npm run evidence:http` on 2026-12-17T23:34:51.573Z against the real server process (http://localhost:3456, pid 10460) and a freshly seeded SQLite file.
+Captured by `npm run evidence:http` on 2026-12-17T23:48:46.580Z against the real server process (http://localhost:3456, pid 27652) and a freshly seeded SQLite file.
 
 Each request below bypasses the browser entirely (sent directly to the API), proving that validation happens on the server.
 
@@ -36,9 +36,9 @@ x-frame-options: SAMEORIGIN
   "requester_id": 5,
   "assignee_id": null,
   "resolution_note": null,
-  "created_at": "2026-12-17T23:34:51.586Z",
-  "updated_at": "2026-12-17T23:34:51.586Z",
-  "deadline_at": "2026-12-24T23:34:51.586Z",
+  "created_at": "2026-12-17T23:48:46.591Z",
+  "updated_at": "2026-12-17T23:48:46.591Z",
+  "deadline_at": "2026-12-24T23:48:46.591Z",
   "resolved_at": null,
   "requester_name": "Nour Ibrahim",
   "assignee_name": null,

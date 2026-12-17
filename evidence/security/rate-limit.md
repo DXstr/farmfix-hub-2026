@@ -1,6 +1,6 @@
 # Login rate limiting
 
-Captured by `npm run evidence:http` on 2026-12-17T23:34:52.550Z against the real server process (http://localhost:3456, pid 10460) and a freshly seeded SQLite file.
+Captured by `npm run evidence:http` on 2026-12-17T23:48:47.558Z against the real server process (http://localhost:3456, pid 27652) and a freshly seeded SQLite file.
 
 Default limit: 10 failed attempts per IP per 15 minutes (LOGIN_RATE_LIMIT). Successful logins are not counted (skipSuccessfulRequests).
 

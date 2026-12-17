@@ -1,6 +1,6 @@
 # DELETE — requester withdraws a New request
 
-Captured by `npm run evidence:http` on 2026-12-17T23:34:52.529Z against the real server process (http://localhost:3456, pid 10460) and a freshly seeded SQLite file.
+Captured by `npm run evidence:http` on 2026-12-17T23:48:47.537Z against the real server process (http://localhost:3456, pid 27652) and a freshly seeded SQLite file.
 
 Completes CRUD.
 

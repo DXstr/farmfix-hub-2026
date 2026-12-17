@@ -1,6 +1,6 @@
 # J1 Browse / discover — HTTP and data evidence
 
-Captured by `npm run evidence:http` on 2026-12-17T23:34:51.549Z against the real server process (http://localhost:3456, pid 10460) and a freshly seeded SQLite file.
+Captured by `npm run evidence:http` on 2026-12-17T23:48:46.555Z against the real server process (http://localhost:3456, pid 27652) and a freshly seeded SQLite file.
 
 User: manager (sees all), requester (own only), technician (assigned only).
 
@@ -36,9 +36,9 @@ x-frame-options: SAMEORIGIN
       "requester_id": 4,
       "assignee_id": 2,
       "resolution_note": null,
-      "created_at": "2026-12-17T17:34:50.393Z",
-      "updated_at": "2026-12-17T18:34:50.393Z",
-      "deadline_at": "2026-12-17T21:34:50.393Z",
+      "created_at": "2026-12-17T17:48:45.534Z",
+      "updated_at": "2026-12-17T18:48:45.534Z",
+      "deadline_at": "2026-12-17T21:48:45.534Z",
       "resolved_at": null,
       "requester_name": "Omar Khaled",
       "assignee_name": "Tarek Hassan",
@@ -58,9 +58,9 @@ x-frame-options: SAMEORIGIN
       "requester_id": 5,
       "assignee_id": 2,
       "resolution_note": null,
-      "created_at": "2026-12-17T20:34:50.393Z",
-      "updated_at": "2026-12-17T20:49:50.393Z",
-      "deadline_at": "2026-12-18T00:34:50.393Z",
+      "created_at": "2026-12-17T20:48:45.534Z",
+      "updated_at": "2026-12-17T21:03:45.534Z",
+      "deadline_at": "2026-12-18T00:48:45.534Z",
       "resolved_at": null,
       "requester_name": "Nour Ibrahim",
       "assignee_name": "Tarek Hassan",
@@ -100,9 +100,9 @@ x-frame-options: SAMEORIGIN
     "requester_id": 4,
     "assignee_id": 2,
     "resolution_note": null,
-    "created_at": "2026-12-17T17:34:50.393Z",
-    "updated_at": "2026-12-17T18:34:50.393Z",
-    "deadline_at": "2026-12-17T21:34:50.393Z",
+    "created_at": "2026-12-17T17:48:45.534Z",
+    "updated_at": "2026-12-17T18:48:45.534Z",
+    "deadline_at": "2026-12-17T21:48:45.534Z",
     "resolved_at": null,
     "requester_name": "Omar Khaled",
     "assignee_name": "Tarek Hassan",
@@ -166,9 +166,9 @@ x-frame-options: SAMEORIGIN
       "requester_id": 4,
       "assignee_id": 2,
       "resolution_note": null,
-      "created_at": "2026-12-17T17:34:50.393Z",
-      "updated_at": "2026-12-17T18:34:50.393Z",
-      "deadline_at": "2026-12-17T21:34:50.393Z",
+      "created_at": "2026-12-17T17:48:45.534Z",
+      "updated_at": "2026-12-17T18:48:45.534Z",
+      "deadline_at": "2026-12-17T21:48:45.534Z",
       "resolved_at": null,
       "requester_name": "Omar Khaled",
       "assignee_name": "Tarek Hassan",
@@ -188,9 +188,9 @@ x-frame-options: SAMEORIGIN
       "requester_id": 4,
       "assignee_id": null,
       "resolution_note": null,
-      "created_at": "2026-12-17T21:34:50.393Z",
-      "updated_at": "2026-12-17T21:34:50.393Z",
-      "deadline_at": "2026-12-18T01:34:50.393Z",
+      "created_at": "2026-12-17T21:48:45.534Z",
+      "updated_at": "2026-12-17T21:48:45.534Z",
+      "deadline_at": "2026-12-18T01:48:45.534Z",
       "resolved_at": null,
       "requester_name": "Omar Khaled",
       "assignee_name": null,
@@ -228,9 +228,9 @@ x-frame-options: SAMEORIGIN
   "requester_id": 4,
   "assignee_id": 2,
   "resolution_note": null,
-  "created_at": "2026-12-17T17:34:50.393Z",
-  "updated_at": "2026-12-17T18:34:50.393Z",
-  "deadline_at": "2026-12-17T21:34:50.393Z",
+  "created_at": "2026-12-17T17:48:45.534Z",
+  "updated_at": "2026-12-17T18:48:45.534Z",
+  "deadline_at": "2026-12-17T21:48:45.534Z",
   "resolved_at": null,
   "requester_name": "Omar Khaled",
   "assignee_name": "Tarek Hassan",
@@ -241,7 +241,7 @@ x-frame-options: SAMEORIGIN
       "from_status": null,
       "to_status": "new",
       "note": "Request reported",
-      "changed_at": "2026-12-17T17:34:50.393Z",
+      "changed_at": "2026-12-17T17:48:45.534Z",
       "changed_by_name": "Omar Khaled"
     },
     {
@@ -249,7 +249,7 @@ x-frame-options: SAMEORIGIN
       "from_status": "new",
       "to_status": "assigned",
       "note": "Assigned to Tarek Hassan",
-      "changed_at": "2026-12-17T18:04:50.393Z",
+      "changed_at": "2026-12-17T18:18:45.534Z",
       "changed_by_name": "Mona Adel"
     },
     {
@@ -257,7 +257,7 @@ x-frame-options: SAMEORIGIN
       "from_status": "assigned",
       "to_status": "in_progress",
       "note": null,
-      "changed_at": "2026-12-17T18:34:50.393Z",
+      "changed_at": "2026-12-17T18:48:45.534Z",
       "changed_by_name": "Tarek Hassan"
     }
   ]

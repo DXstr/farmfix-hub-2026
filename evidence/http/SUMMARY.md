@@ -1,6 +1,6 @@
 # HTTP evidence run — summary of checks
 
-Run on 2026-12-17T23:34:53.411Z with Node v26.12.1.
+Run on 2026-12-17T23:48:48.352Z with Node v26.12.1.
 
 | Result | Check | Expected | Actual |
 |---|---|---|---|

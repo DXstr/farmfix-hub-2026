@@ -1,0 +1,67 @@
+# npm test — 2026-12-17T23:49:42Z — Node v26.12.1
+
+> farmfix-hub@1.0.0 test
+> node --test --test-concurrency=1 tests/
+
+✔ login: valid credentials -> 200, user without password hash, httpOnly session cookie (355.2416ms)
+✔ login: wrong password and unknown user -> same 401 message; missing fields -> 400 (298.6416ms)
+✔ logout ends the session (subsequent call -> 401) (196.2855ms)
+✔ J1: no session -> 401 on every data route (112.395ms)
+✔ J1: manager sees all 12 requests; sorted by priority score descending (179.9251ms)
+✔ J1: role scoping — requester sees only own, technician only assigned (263.7185ms)
+✔ J1: combined filters status=open & priority=critical & q=pump return only matching rows (175.1479ms)
+✔ J1: asset filter and an empty result (179.6235ms)
+✔ J1: invalid filter values -> 400 with details (174.2556ms)
+✔ J1: GET /api/requests/:id -> 200 with history; unknown id -> 404; not yours -> 403 (202.9762ms)
+✔ J1: overdue flag is derived from the deadline and the clock (196.2799ms)
+✔ J2: valid report -> 201, server-computed priority, stored row + first history entry (194.3257ms)
+✔ J2: tampered priority/status/requester fields from the browser are ignored (196.4019ms)
+✔ J2: input is trimmed before length checks and storage (197.5886ms)
+✔ J2: invalid input -> 400 with one error per field, nothing stored (231.3106ms)
+✔ J2: malformed JSON -> 400 (controlled error, no stack trace) (192.1887ms)
+✔ J2: duplicate open request for same asset in same field -> 409 (case-insensitive) (202.9996ms)
+✔ J2: no session -> 401 (110.5884ms)
+✔ J2: the record survives a restart (new DB connection + new app on the same file) (289.041ms)
+✔ J3: full workflow new -> assigned -> in_progress -> resolved -> closed, with stored history (292.4612ms)
+✔ J3: resolving clears the Overdue flag and lowers the summary counters (307.3746ms)
+✔ J3: access control — other technician and requester get 403, nothing changes (297.351ms)
+✔ J3: manager cannot do the technician steps (only the assigned technician progresses work) (190.2116ms)
+✔ J3: illegal jumps -> 409 (skip a step, go backwards, close an open request) (289.6546ms)
+✔ J3: resolving without a note -> 400; invalid status value -> 400; invalid technician -> 400 (310.967ms)
+✔ J3: unknown request -> 404 on assign and status (205.9396ms)
+✔ J3: manager reopens a resolved request -> back to assigned technician (199.4586ms)
+✔ DELETE: requester withdraws own New request -> 204 and the row is gone (history cascades) (202.1907ms)
+✔ DELETE: not New -> 409; someone else -> 403; manager -> 403; unknown -> 404 (375.6026ms)
+✔ summary counts equal a direct count of the stored data (196.4296ms)
+✔ unknown API route -> JSON 404 (100.7815ms)
+✔ pump failure at flowering with high urgency is Critical (score 9, 4 h deadline) (1.1937ms)
+✔ the same pump failure at seedling stage ranks lower than at flowering (the unique rule) (0.1897ms)
+✔ level boundaries: 9/8 critical, 7/6 high, 5/4 normal, 3 low (1.3767ms)
+✔ deadlines per level: 4 h, 24 h, 72 h, 7 days (0.2929ms)
+✔ exhaustive: every combination equals the sum of the three point tables and stays in 3..9 (0.5363ms)
+✔ point tables match the proposal (0.1426ms)
+✔ unvalidated values are refused instead of producing NaN (0.247ms)
+✔ overdue: open request past its deadline is overdue; exactly at / before the deadline is not (0.1696ms)
+✔ overdue: resolved and closed requests are never overdue (0.2003ms)
+✔ overdue is time-zone independent (regression test for the "Overdue too early" diagnosis) (0.2131ms)
+✔ passwords are stored as bcrypt hashes, never in plain text (125.8914ms)
+✔ session tokens are stored hashed (SHA-256), not as the cookie value (308.6905ms)
+✔ forged / expired session cookie -> 401 (211.7179ms)
+✔ SQL injection in search text is treated as data (parameterized query) (201.5873ms)
+✔ SQL injection in login is harmless (199.6702ms)
+✔ LIKE wildcards in search are escaped ("%" matches literally) (201.1341ms)
+✔ XSS payload is stored and returned as plain text (rendered with textContent in the UI) (194.8801ms)
+✔ front-end never uses innerHTML / insertAdjacentHTML with data (1.7543ms)
+✔ security headers are set by helmet (CSP, nosniff, frame protection) and x-powered-by is hidden (107.6546ms)
+✔ login rate limiting: the attempt after the limit -> 429 (416.9588ms)
+✔ broken access control: role comes from the server session, not from the request body (216.5932ms)
+✔ oversized JSON body -> 413 (211.885ms)
+✔ no secrets committed: .env is git-ignored and only .env.example is present (0.78ms)
+ℹ tests 54
+ℹ suites 0
+ℹ pass 54
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10397.4208

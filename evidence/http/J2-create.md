@@ -1,6 +1,6 @@
 # J2 Create / submit — HTTP, data and persistence evidence
 
-Captured by `npm run evidence:http` on 2026-12-17T23:34:51.573Z against the real server process (http://localhost:3456, pid 10460) and a freshly seeded SQLite file.
+Captured by `npm run evidence:http` on 2026-12-17T23:48:46.580Z against the real server process (http://localhost:3456, pid 27652) and a freshly seeded SQLite file.
 
 User: worker.nour (requester) reports a broken pump at flowering stage.
 
@@ -36,9 +36,9 @@ x-frame-options: SAMEORIGIN
   "requester_id": 5,
   "assignee_id": null,
   "resolution_note": null,
-  "created_at": "2026-12-17T23:34:51.576Z",
-  "updated_at": "2026-12-17T23:34:51.576Z",
-  "deadline_at": "2026-12-18T03:34:51.576Z",
+  "created_at": "2026-12-17T23:48:46.580Z",
+  "updated_at": "2026-12-17T23:48:46.580Z",
+  "deadline_at": "2026-12-18T03:48:46.580Z",
   "resolved_at": null,
   "requester_name": "Nour Ibrahim",
   "assignee_name": null,
@@ -65,8 +65,8 @@ SELECT id, location, asset_type, growth_stage, urgency, priority_score, priority
     "priority_level": "critical",
     "status": "new",
     "requester_id": 5,
-    "created_at": "2026-12-17T23:34:51.576Z",
-    "deadline_at": "2026-12-18T03:34:51.576Z"
+    "created_at": "2026-12-17T23:48:46.580Z",
+    "deadline_at": "2026-12-18T03:48:46.580Z"
   }
 ]
 ```
@@ -85,16 +85,16 @@ SELECT request_id, from_status, to_status, changed_by, note, changed_at FROM sta
     "to_status": "new",
     "changed_by": 5,
     "note": "Request reported",
-    "changed_at": "2026-12-17T23:34:51.576Z"
+    "changed_at": "2026-12-17T23:48:46.580Z"
   }
 ]
 ```
 
 ### Persistence across a restart
 
-Server process 10460 was stopped (kill) and a new process was started on the same database file.
+Server process 27652 was stopped (kill) and a new process was started on the same database file.
 
-New server process pid: 17716
+New server process pid: 13624
 
 ### GET the same request #13 after the restart
 
@@ -124,9 +124,9 @@ x-frame-options: SAMEORIGIN
   "requester_id": 5,
   "assignee_id": null,
   "resolution_note": null,
-  "created_at": "2026-12-17T23:34:51.576Z",
-  "updated_at": "2026-12-17T23:34:51.576Z",
-  "deadline_at": "2026-12-18T03:34:51.576Z",
+  "created_at": "2026-12-17T23:48:46.580Z",
+  "updated_at": "2026-12-17T23:48:46.580Z",
+  "deadline_at": "2026-12-18T03:48:46.580Z",
   "resolved_at": null,
   "requester_name": "Nour Ibrahim",
   "assignee_name": null,
@@ -137,7 +137,7 @@ x-frame-options: SAMEORIGIN
       "from_status": null,
       "to_status": "new",
       "note": "Request reported",
-      "changed_at": "2026-12-17T23:34:51.576Z",
+      "changed_at": "2026-12-17T23:48:46.580Z",
       "changed_by_name": "Nour Ibrahim"
     }
   ]

@@ -1,6 +1,6 @@
 # Injection, XSS and header evidence
 
-Captured by `npm run evidence:http` on 2026-12-17T23:34:52.539Z against the real server process (http://localhost:3456, pid 10460) and a freshly seeded SQLite file.
+Captured by `npm run evidence:http` on 2026-12-17T23:48:47.548Z against the real server process (http://localhost:3456, pid 27652) and a freshly seeded SQLite file.
 
 Captured against the running server.
 
@@ -54,9 +54,9 @@ x-frame-options: SAMEORIGIN
   "requester_id": 4,
   "assignee_id": null,
   "resolution_note": null,
-  "created_at": "2026-12-17T23:34:52.544Z",
-  "updated_at": "2026-12-17T23:34:52.544Z",
-  "deadline_at": "2026-12-18T03:34:52.544Z",
+  "created_at": "2026-12-17T23:48:47.554Z",
+  "updated_at": "2026-12-17T23:48:47.554Z",
+  "deadline_at": "2026-12-18T03:48:47.554Z",
   "resolved_at": null,
   "requester_name": "Omar Khaled",
   "assignee_name": null,
