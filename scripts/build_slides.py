@@ -231,7 +231,7 @@ s = slide("Real defect fixed with before/after evidence (D1)", "Wide screens kep
 picture(s, "evidence/diagnosis/D1-layout-before.png", Inches(0.4), Inches(1.75), Inches(6.2), Inches(3.9))
 picture(s, "evidence/diagnosis/D1-layout-after.png", Inches(6.75), Inches(1.75), Inches(6.2), Inches(3.9))
 text(s, Inches(0.5), Inches(5.85), Inches(12.3), Inches(1.2), [
-    "Also fixed: D2 browser 'required' hid the server's 400 on the resolve form · D3 successful logins counted toward the rate limit"], size=15, color=MUTED)
+    "Also fixed: D2 browser 'required' hid the server's 400 on the resolve form · D3 successful logins counted toward the rate limit · D5 clean install failed (native build) → .npmrc"], size=15, color=MUTED)
 
 # 14 Limitations & future
 s = slide("Limitations and future work")

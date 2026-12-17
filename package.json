@@ -16,7 +16,7 @@
     "evidence": "npm run evidence:http && npm run evidence:screens && npm run evidence:compat && npm run diagnose"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "license": "UNLICENSED",
   "private": true,

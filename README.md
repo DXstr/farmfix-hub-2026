@@ -19,7 +19,7 @@ and the technician moves it through a controlled workflow until it is resolved a
 
 | Tool | Version | Check |
 |---|---|---|
-| Node.js | **20 or newer** (tested on 26.12.1) | `node -v` |
+| Node.js | **22 or newer** (required by better-sqlite3 and helmet; tested on 26.12.1) | `node -v` |
 | npm | comes with Node (tested on 11.20.0) | `npm -v` |
 | A modern browser | Chrome / Edge / Firefox | — |
 
@@ -49,6 +49,13 @@ Password for every demo account: **`FarmFix2026!`** (seed/demo data only; it is 
 Optional settings are listed in [`.env.example`](.env.example) (`PORT`, `DB_PATH`, `SESSION_TTL_HOURS`,
 `COOKIE_SECURE`, `LOGIN_RATE_LIMIT`, `LOGIN_RATE_WINDOW_MIN`). Example: `PORT=4000 npm start`
 (PowerShell: `$env:PORT=4000; npm start`).
+
+**If setup fails**
+- `npm install` tries to compile `better-sqlite3`: the project's `.npmrc` (`ignore-scripts=true`) prevents this, because the package ships
+  prebuilt binaries for Windows, macOS and Linux. Keep `.npmrc` next to `package.json`.
+- "Unsupported engine" or syntax errors: install Node.js 22 LTS or newer.
+- Port 3000 busy: `PORT=4000 npm start` (PowerShell: `$env:PORT=4000; npm start`).
+- "Too many login attempts": restart the server (the limiter is in memory).
 
 **Data survives a restart:** stop the server (Ctrl+C) and run `npm start` again; everything you created is
 still there. `npm run db:reset` returns to the seed data.

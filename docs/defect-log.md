@@ -22,6 +22,13 @@
 ### D4 — Test assumption was wrong, not the code (recorded for honesty)
 - The test "LIKE wildcards are escaped" first expected `q=%` to return 0 rows. It returned 1. Investigation showed that seed request #2 really contains "0%" in its description, so the escaping **worked**. The test was corrected to expect exactly request #2.
 
+### D5 — `npm install` failed on a clean machine (found by the clean-install test)
+- **Symptom:** installing from the `git archive` of the source in an empty folder failed with `gyp ERR! find VS`, and afterwards `Cannot find module 'better-sqlite3'`. The development folder worked.
+- **Diagnosis:** the npm debug log showed `info run better-sqlite3@13.2.0 install node-gyp rebuild`. npm infers that script because the package contains `binding.gyp`, and it needs Visual Studio C++ build tools. In the development folder npm had skipped the script, and the package's **prebuilt** binary (`prebuilds/win32-x64.node`) was used.
+- **Fix:** a project `.npmrc` with `ignore-scripts=true` (none of our dependencies needs an install script). Also corrected the minimum Node version to **22** (required by better-sqlite3 and helmet). Commit `e09104d`.
+- **Evidence:** `evidence/quality/clean-install.txt` (fresh copy: install OK, 54/54 tests, server answers 200/401/200).
+- **Lesson:** "it works on my machine" is not a tested setup, which is why the rules ask for *tested* setup instructions.
+
 ### Diagnosis case with insufficient initial evidence
 See [`diagnosis-overdue-too-early.md`](diagnosis-overdue-too-early.md).
 

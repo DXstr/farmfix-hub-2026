@@ -79,5 +79,6 @@ Automated: Chrome 158 and Edge 159 at 320, 375, 768, 1280 and 1920 px, all passe
 
 ## 7. Clean-install verification
 
-The setup steps in the README were run from a fresh copy of the tagged source archive (no `node_modules`, no `data/`).
-The output is recorded in `evidence/quality/clean-install.txt`.
+The setup steps in the README were run on a fresh copy made with `git archive` (no `node_modules`, no `data/`).
+The first attempt **failed** (defect D5: npm tried to compile better-sqlite3). After the `.npmrc` fix the clean copy installs,
+seeds, passes 54/54 tests and serves the app. Output: `evidence/quality/clean-install.txt`.

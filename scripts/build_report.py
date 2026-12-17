@@ -421,6 +421,7 @@ table(["#", "Defect", "Fix", "Evidence"], [
      "two-column grid only when a request is selected (.has-detail)", f"before/after screenshots; table width {d1b}px → {d1a}px at 1280 px"],
     ["D2", "The browser's 'required' attribute hid the server's 400 message on the resolve form", "action forms use novalidate", "screenshot 13"],
     ["D3", "Successful logins counted toward the login rate limit", "skipSuccessfulRequests", "rate-limit evidence: 10 × 401 then 429"],
+    ["D5", "npm install failed on a clean machine: npm tried to compile better-sqlite3 (no C++ tools)", ".npmrc ignore-scripts=true (prebuilt binaries are shipped); Node ≥ 22", "clean-install.txt: fresh copy installs, 54/54 tests"],
 ], widths=[0.4, 2.4, 1.9, 1.8], size=8.5)
 subheading("12.3 Known limitations")
 for b in [
@@ -442,6 +443,7 @@ table(["Challenge", "Solution"], [
     ["Showing real persistence", "The evidence script kills and restarts the actual server process."],
     ["One page that works on phones and desktops without duplicating markup", "A single semantic table restyled as cards with CSS Grid below 760 px."],
     ["Clear distinction between 400 / 403 / 404 / 409", "Fixed check order: value → existence/visibility → permission → workflow → note."],
+    ["Setup worked on our machine but failed on a clean copy (native build)", "Clean-install test from git archive exposed it; fixed with .npmrc and documented Node ≥ 22."],
     ["Accessibility scan blocked by our own Content-Security-Policy", "The test browser bypasses CSP only for the axe injection; the CSP itself is verified in the security tests."],
 ], widths=[2.6, 3.9], size=8.5)
 

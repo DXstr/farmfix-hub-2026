@@ -1,0 +1,32 @@
+# Clean-install verification
+Date (UTC): 2026-12-17T23:51:43Z
+Source: git archive of commit e09104d, extracted to an empty folder (no node_modules, no data/)
+Machine: Node v26.12.1, npm 11.20.0, Windows 11 (no Visual Studio C++ build tools installed)
+
+## Before install
+(no node_modules)
+(no data/)
+
+## npm install
+
+added 117 packages in 5s
+
+## npm run db:reset
+Database reset: <tmp>\farmfix\data\farmfix.db
+Loaded 5 users, 12 requests, 26 history rows.
+Demo accounts (password "FarmFix2026!"): manager [manager], tech.tarek [technician], tech.salma [technician], worker.omar [requester], worker.nour [requester]
+
+## npm test (summary)
+ℹ tests 54
+ℹ pass 54
+ℹ fail 0
+
+## npm start (port 3210) + HTTP smoke test
+FarmFix Hub running at http://localhost:3210
+Database file: <tmp>\farmfix\data\farmfix.db
+GET / -> 200
+GET /api/requests (no session) -> 401
+POST /api/login manager -> 200
+GET /api/summary -> {"total":12,"open":10,"critical":4,"overdue":5,"byStatus":{"in_progress":2,"new":5,"assigned":3,"resolved":1,"closed":1}}
+
+Result: setup instructions in README §2 work on a clean copy.

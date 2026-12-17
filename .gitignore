@@ -5,6 +5,6 @@ data/
 .DS_Store
 Thumbs.db
 ~$*
-submission/*.zip
 course_materials/
 preparation/
+submission/
