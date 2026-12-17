@@ -10,7 +10,10 @@
     "test": "node --test --test-concurrency=1 tests/",
     "evidence:http": "node scripts/capture-http-evidence.js",
     "evidence:screens": "node scripts/capture-screenshots.js",
-    "diagnose": "node scripts/diagnose-overdue.js"
+    "diagnose": "node scripts/diagnose-overdue.js",
+    "evidence:compat": "node scripts/compat-check.js",
+    "evidence:defect": "node scripts/defect-layout-before-after.js",
+    "evidence": "npm run evidence:http && npm run evidence:screens && npm run evidence:compat && npm run diagnose"
   },
   "engines": {
     "node": ">=20"
@@ -25,6 +28,7 @@
     "helmet": "^9.0.0"
   },
   "devDependencies": {
+    "axe-core": "^4.14.1",
     "puppeteer-core": "^26.3.0",
     "supertest": "^7.3.2"
   }

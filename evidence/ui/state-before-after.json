@@ -1,0 +1,183 @@
+{
+  "note": "window.farmfix.state captured before and after typing \"pump\" and choosing priority=critical. The rendered counter read: 1 of 12 requests",
+  "before": {
+    "user": {
+      "id": 1,
+      "username": "manager",
+      "display_name": "Mona Adel",
+      "role": "manager"
+    },
+    "filters": {
+      "q": "",
+      "status": "open",
+      "priority": "all",
+      "asset_type": "all",
+      "sort": "priority"
+    },
+    "requests": [
+      {
+        "id": 1,
+        "priority_level": "critical",
+        "status": "in_progress",
+        "asset_type": "irrigation_pump",
+        "location": "North Field A",
+        "overdue": true
+      },
+      {
+        "id": 4,
+        "priority_level": "critical",
+        "status": "assigned",
+        "asset_type": "machinery",
+        "location": "South Field C",
+        "overdue": false
+      },
+      {
+        "id": 2,
+        "priority_level": "critical",
+        "status": "new",
+        "asset_type": "soil_sensor",
+        "location": "Greenhouse 2",
+        "overdue": false
+      },
+      {
+        "id": 12,
+        "priority_level": "critical",
+        "status": "new",
+        "asset_type": "gateway",
+        "location": "Greenhouse 2",
+        "overdue": false
+      },
+      {
+        "id": 8,
+        "priority_level": "high",
+        "status": "in_progress",
+        "asset_type": "irrigation_pump",
+        "location": "Greenhouse 1",
+        "overdue": true
+      },
+      {
+        "id": 3,
+        "priority_level": "high",
+        "status": "assigned",
+        "asset_type": "valve",
+        "location": "Orchard East",
+        "overdue": true
+      },
+      {
+        "id": 11,
+        "priority_level": "normal",
+        "status": "assigned",
+        "asset_type": "soil_sensor",
+        "location": "South Field C",
+        "overdue": true
+      },
+      {
+        "id": 6,
+        "priority_level": "normal",
+        "status": "new",
+        "asset_type": "weather_sensor",
+        "location": "West Field B",
+        "overdue": false
+      },
+      {
+        "id": 7,
+        "priority_level": "low",
+        "status": "new",
+        "asset_type": "valve",
+        "location": "North Field A",
+        "overdue": true
+      },
+      {
+        "id": 10,
+        "priority_level": "low",
+        "status": "new",
+        "asset_type": "other",
+        "location": "Orchard West",
+        "overdue": false
+      }
+    ],
+    "totalVisible": 12,
+    "summary": {
+      "total": 12,
+      "open": 10,
+      "critical": 4,
+      "overdue": 5,
+      "byStatus": {
+        "in_progress": 2,
+        "new": 5,
+        "assigned": 3,
+        "resolved": 1,
+        "closed": 1
+      }
+    },
+    "selectedId": null,
+    "selected": null,
+    "technicians": [
+      {
+        "id": 3,
+        "display_name": "Salma Fathy"
+      },
+      {
+        "id": 2,
+        "display_name": "Tarek Hassan"
+      }
+    ],
+    "loading": false,
+    "error": null,
+    "flash": null
+  },
+  "after": {
+    "user": {
+      "id": 1,
+      "username": "manager",
+      "display_name": "Mona Adel",
+      "role": "manager"
+    },
+    "filters": {
+      "q": "pump",
+      "status": "open",
+      "priority": "critical",
+      "asset_type": "all",
+      "sort": "priority"
+    },
+    "requests": [
+      {
+        "id": 1,
+        "priority_level": "critical",
+        "status": "in_progress",
+        "asset_type": "irrigation_pump",
+        "location": "North Field A",
+        "overdue": true
+      }
+    ],
+    "totalVisible": 12,
+    "summary": {
+      "total": 12,
+      "open": 10,
+      "critical": 4,
+      "overdue": 5,
+      "byStatus": {
+        "in_progress": 2,
+        "new": 5,
+        "assigned": 3,
+        "resolved": 1,
+        "closed": 1
+      }
+    },
+    "selectedId": null,
+    "selected": null,
+    "technicians": [
+      {
+        "id": 3,
+        "display_name": "Salma Fathy"
+      },
+      {
+        "id": 2,
+        "display_name": "Tarek Hassan"
+      }
+    ],
+    "loading": false,
+    "error": null,
+    "flash": null
+  }
+}
