@@ -7,10 +7,11 @@ const { COOKIE_NAME, hashToken, cookieHeader, verifyPassword, requireAuth, requi
 function authRoutes({ loginRateLimit, loginRateWindowMin, sessionTtlHours, cookieSecure }) {
   const router = express.Router();
 
-  // Brute-force protection: at most `loginRateLimit` login attempts per IP per window -> 429.
+  // Brute-force protection: at most `loginRateLimit` FAILED login attempts per IP per window -> 429.
   const loginLimiter = rateLimit({
     windowMs: loginRateWindowMin * 60 * 1000,
     limit: loginRateLimit,
+    skipSuccessfulRequests: true, // only failed attempts count, so normal logins never lock users out
     standardHeaders: 'draft-7',
     legacyHeaders: false,
     message: { error: 'Too many login attempts. Please wait and try again.' },

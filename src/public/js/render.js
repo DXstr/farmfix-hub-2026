@@ -122,6 +122,7 @@ export function renderBoard(s) {
 let lastRenderedDetail;
 export function renderDetail(s) {
   const panel = $('detail');
+  panel.parentElement.classList.toggle('has-detail', Boolean(s.selected));
   if (!s.selected) { panel.hidden = true; lastRenderedDetail = null; return; }
   if (s.selected === lastRenderedDetail) return; // don't wipe a note the user is typing
   lastRenderedDetail = s.selected;
@@ -168,7 +169,7 @@ function actionControl(action, s) {
         el('option', { value: '', text: 'Choose technician…' }),
         ...s.technicians.map((t) => el('option', { value: String(t.id), text: t.display_name, selected: t.id === r.assignee_id })),
       ]);
-      return el('form', { dataset: { action: 'assign' } }, [
+      return el('form', { noValidate: true, dataset: { action: 'assign' } }, [
         el('label', { for: 'assign-tech', text: r.assignee_id ? 'Reassign technician' : 'Assign technician' }),
         select,
         el('button', { type: 'submit', className: 'btn btn-primary', text: r.assignee_id ? 'Reassign' : 'Assign' }),
@@ -177,7 +178,7 @@ function actionControl(action, s) {
     case 'start':
       return el('button', { type: 'button', className: 'btn btn-primary', dataset: { action: 'start' }, text: 'Start work (In progress)' });
     case 'resolve':
-      return el('form', { dataset: { action: 'resolve' } }, [
+      return el('form', { noValidate: true, dataset: { action: 'resolve' } }, [
         el('label', { for: 'resolve-note', text: 'Resolution note (required, 5–500 characters)' }),
         el('textarea', { id: 'resolve-note', name: 'note', rows: 3, required: true, maxLength: 500 }),
         el('button', { type: 'submit', className: 'btn btn-primary', text: 'Mark resolved' }),
