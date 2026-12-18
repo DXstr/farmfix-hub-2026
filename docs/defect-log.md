@@ -6,8 +6,8 @@
 - **Found by:** reviewing the 1280 px screenshot from `npm run evidence:screens`.
 - **Symptom:** at widths ≥ 1100 px the board table used only part of the width, with a large empty area on the right, even when no request was selected.
 - **Diagnosis:** DevTools/measurement showed `.board-layout` had `grid-template-columns: minmax(0,1fr) 380px` at all times. The 380 px track was reserved even though `#detail` was `hidden`.
-- **Fix:** the two-column grid now applies only when a request is selected. `render.js` toggles the `.has-detail` class on the layout, and `styles.css` uses `.board-layout.has-detail { grid-template-columns: … }`. Commit `e64179a`.
-- **Before/after evidence:** `evidence/diagnosis/D1-layout-before.png` vs `D1-layout-after.png`. Measured table width at 1280 px: **852 px before → 1248 px after** (`D1-layout-measurements.md`, generated with the stylesheet from commit `ce369d4` vs the current one).
+- **Fix:** the two-column grid now applies only when a request is selected. `render.js` toggles the `.has-detail` class on the layout, and `styles.css` uses `.board-layout.has-detail { grid-template-columns: … }`. Commit `8e80597`.
+- **Before/after evidence:** `evidence/diagnosis/D1-layout-before.png` vs `D1-layout-after.png`. Measured table width at 1280 px: **852 px before → 1248 px after** (`D1-layout-measurements.md`, generated with the stylesheet from commit `2edcc7c` vs the current one).
 
 ### D2 — Server validation message never shown on the "resolve" form
 - **Symptom:** while capturing evidence, submitting "Mark resolved" with an empty note did nothing visible: no message and no request in the Network tab.
@@ -25,7 +25,7 @@
 ### D5 — `npm install` failed on a clean machine (found by the clean-install test)
 - **Symptom:** installing from the `git archive` of the source in an empty folder failed with `gyp ERR! find VS`, and afterwards `Cannot find module 'better-sqlite3'`. The development folder worked.
 - **Diagnosis:** the npm debug log showed `info run better-sqlite3@13.2.0 install node-gyp rebuild`. npm infers that script because the package contains `binding.gyp`, and it needs Visual Studio C++ build tools. In the development folder npm had skipped the script, and the package's **prebuilt** binary (`prebuilds/win32-x64.node`) was used.
-- **Fix:** a project `.npmrc` with `ignore-scripts=true` (none of our dependencies needs an install script). Also corrected the minimum Node version to **22** (required by better-sqlite3 and helmet). Commit `e09104d`.
+- **Fix:** a project `.npmrc` with `ignore-scripts=true` (none of our dependencies needs an install script). Also corrected the minimum Node version to **22** (required by better-sqlite3 and helmet). Commit `1e95d44`.
 - **Evidence:** `evidence/quality/clean-install.txt` (fresh copy: install OK, 54/54 tests, server answers 200/401/200).
 - **Lesson:** "it works on my machine" is not a tested setup, which is why the rules ask for *tested* setup instructions.
 

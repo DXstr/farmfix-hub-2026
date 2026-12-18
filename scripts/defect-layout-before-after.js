@@ -2,7 +2,7 @@
 /**
  * Before/after evidence for defect D1 (docs/defect-log.md): at >= 1100 px the board kept an empty
  * 380 px column for the detail panel even when no request was selected.
- * BEFORE = stylesheet from commit ce369d4 (served via request interception); AFTER = current stylesheet.
+ * BEFORE = stylesheet from commit 2edcc7c (served via request interception); AFTER = current stylesheet.
  * Usage: node scripts/defect-layout-before-after.js
  */
 const fs = require('fs');
@@ -15,7 +15,7 @@ const { createApp } = require('../src/server/app');
 const { seed, DEMO_PASSWORD } = require('../db/seed');
 
 const OUT = path.join(__dirname, '..', 'evidence', 'diagnosis');
-const BEFORE_COMMIT = 'ce369d4';
+const BEFORE_COMMIT = '2edcc7c';
 const exe = [process.env.CHROME_PATH, 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'].filter(Boolean).find((p) => fs.existsSync(p));
 
 (async () => {

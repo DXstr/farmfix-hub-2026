@@ -1,6 +1,6 @@
 # Clean-install verification
 Date (UTC): 2026-12-17T23:51:43Z
-Source: git archive of commit e09104d, extracted to an empty folder (no node_modules, no data/)
+Source: git archive of commit 1e95d44, extracted to an empty folder (no node_modules, no data/)
 Machine: Node v26.12.1, npm 11.20.0, Windows 11 (no Visual Studio C++ build tools installed)
 
 ## Before install
