@@ -42,8 +42,8 @@ Paths are relative to the repository root.
 | A 2xx status doesn't prove the business result | Tests compare stored rows / direct SQL; HTTP evidence includes direct DB queries |
 | Diagnosis case with insufficient initial evidence | `docs/diagnosis-overdue-too-early.md` + `evidence/diagnosis/overdue-before-after.md` |
 | Meaningful repository history, no secrets | Git history with small commits; `.env` ignored; `.env.example` only. **The team must push it to the course GitHub repository.** |
-| Final tagged version runs locally with tested setup | Tag `v1.0`; clean-install test in `evidence/quality/clean-install.txt` |
-| Every student explains their own work | `docs/individual-contributions.md` (the team must fill this in), study guide |
+| Final tagged version runs locally with tested setup | Tag `v1.1`; clean-install test in `evidence/quality/clean-install.txt` |
+| Every student explains their own work | `docs/individual-contributions.md` (Haneen: front end + J1; Ayman: server/database + J3), report §15 |
 | Extras don't replace mandatory functionality | No extra frameworks/cloud/AI features; scope matches the proposal |
 
 ## 4. Milestones
@@ -55,7 +55,7 @@ Paths are relative to the repository root.
 | M2 | event → state → derived → render; modular JS; one defect diagnosed + fixed with before/after | `js/*`, `docs/defect-log.md` D1 + `evidence/diagnosis/D1-*` |
 | M3 | integration, HTTP contract, server validation, persistence, end-to-end journey | `src/server/`, `docs/api.md`, `evidence/http/` |
 | M4 | accessibility/compatibility, regression, security verified, business-rule test, insufficient-evidence diagnosis, open defects | `evidence/quality/`, `docs/testing.md`, `docs/security.md`, `tests/priority.test.js`, `docs/diagnosis-overdue-too-early.md`, `docs/defect-log.md` |
-| M5 | tagged version, tested setup, reproducible J1–J3, evidence, report, slides/demo script, defense readiness | tag `v1.0`, `submission/` |
+| M5 | tagged version, tested setup, reproducible J1–J3, evidence, report, slides/demo script, defense readiness | tag `v1.1`, `submission/` |
 
 ## 5. Final submission checklist (from the rules, section 5)
 

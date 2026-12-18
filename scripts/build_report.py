@@ -159,7 +159,7 @@ COMPAT_LINE = re.search(r"(\d+ of \d+ runs passed)", read("evidence/quality/comp
 axe = json.loads(read("evidence/quality/accessibility-axe.json"))
 AXE_V = len(axe["board"]["violations"]) + len(axe["reportDialog"]["violations"])
 D1 = re.findall(r"\| (Before|After) \| [^|]+\| (\d+)px", read("evidence/diagnosis/D1-layout-measurements.md"))
-TAG = sys.argv[1] if len(sys.argv) > 1 else "v1.0"
+TAG = sys.argv[1] if len(sys.argv) > 1 else "v1.1"
 
 # ---------------------------------------------------------------- title block (template layout)
 para("Project Report", bold=True, size=20, color=BLUE, align=WD_ALIGN_PARAGRAPH.CENTER)
@@ -460,12 +460,20 @@ for b in [
 
 # ---------------------------------------------------------------- 15
 heading("15. Individual Contributions")
-para("To be completed truthfully by each team member before submission (see docs/individual-contributions.md). Each member must be "
-     "able to explain their own parts and one complete cross-layer journey.", italic=True)
+para("Each member owns one side of the cross-layer journey and can explain one complete journey end-to-end. "
+     "Security, testing and evidence were shared: each member tested their own part, and the evidence was produced together.")
 table(["Member", "Main responsibilities", "Journey explained end-to-end"], [
-    ["Haneen Sherif Shawky (233813)", "[to be completed by the team]", "[J1 / J2 / J3]"],
-    ["Ayman Mostafa Negm (237701)", "[to be completed by the team]", "[J1 / J2 / J3]"],
-], widths=[2.0, 3.0, 1.5])
+    ["Haneen Sherif Shawky (233813)",
+     "Front end: page structure (index.html), responsive CSS and accessibility; front-end JavaScript (state, render, events, API calls); "
+     "README, report, slides and demo script. Shared: security and testing/evidence.",
+     "J1 Browse / discover"],
+    ["Ayman Mostafa Negm (237701)",
+     "Server API: Express routes, server-side validation, status workflow and Crop-Risk Priority Score; database schema, seed data "
+     "and SQL queries. Shared: security and testing/evidence.",
+     "J3 Review / update"],
+], widths=[1.7, 3.6, 1.2])
+para("Both members can explain J2: Haneen the form and response handling, Ayman the validation, priority calculation and storage. "
+     "Detailed file ownership: docs/individual-contributions.md.", size=9, italic=True)
 
 # ---------------------------------------------------------------- references
 heading("References")
